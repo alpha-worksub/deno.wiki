@@ -23,7 +23,7 @@ If you encounter any of the issues listed below, please follow the suggested wor
 ## Known Issues
 
 ### Issue #5984
-<!-- Link to Issue #5984 goes here -->
+[Issue #5984](https://github.com/denoland/deno/issues/5984)
 **Description:**  
 _(Add a short summary of the bug here)_
 
